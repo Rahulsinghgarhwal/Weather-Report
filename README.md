@@ -70,8 +70,7 @@ reused in a notebook or a script.
   New York +0.21, Cairo +0.20, Singapore +0.09 (all p < 0.001).
 - Hot days are several times more frequent than the ~18 per year expected
   by chance (for example Milan about 57 in recent years).
-- Cairo has almost no heavy-rain days. (Add one sentence about the other
-  cities after looking at your rain chart.)
+- Heavy rain varies by city: Singapore shows the clearest increase in recent decades, Milan fluctuates without a clear trend, and Cairo has almost no days of 20 mm or more. Rainfall is noisier than temperature, so these results are less certain.
 
 ## Limitations
 - Reanalysis data at one grid point per city, not station readings;
