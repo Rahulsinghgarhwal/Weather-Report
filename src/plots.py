@@ -101,9 +101,9 @@ def plot_heavy_rain(heavy_rain):
     heavy_rain["decade"] = heavy_rain["year"] // 10 * 10
     table = heavy_rain.pivot_table(
         index="decade",
-columns="city",
-values="heavy_rain_days",
-aggfunc="mean"
+        columns="city",
+        values="heavy_rain_days",
+        aggfunc="mean",
     )
     fig, ax = plt.subplots(figsize=(10, 5))
     table.plot(kind="bar", ax=ax)
