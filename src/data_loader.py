@@ -38,9 +38,9 @@ def fetch_city_data(city, lat, lon, start_date, end_date):
         response = requests.get(API_URL, params=params, timeout=60)
         response.raise_for_status()
     except requests.RequestException as err:
-raise RuntimeError(
-    f"Could not download data for {city}: {err}"
-) from err
+        raise RuntimeError(
+            f"Could not download data for {city}: {err}"
+        ) from err
     data = response.json()
     if "daily" not in data:
         raise RuntimeError(f"No daily data returned for {city}")
