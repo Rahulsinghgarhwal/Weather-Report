@@ -1,7 +1,7 @@
-requests
-pandas
-numpy
-scipy
-matplotlib
-seaborn
-streamlit
+requests==2.34.2
+pandas==2.3.2
+numpy==2.2.4
+scipy==1.15.2
+matplotlib==3.10.1
+seaborn==0.13.2
+ipykernel
